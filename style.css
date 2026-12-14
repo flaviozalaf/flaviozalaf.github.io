@@ -10,3 +10,12 @@
 .signature-logo img{display:block;width:100%;height:auto}
 .footer-brand .brand-logo{width:34px;height:34px}
 @media(max-width:800px){.portrait-placeholder{width:min(78vw,300px);height:370px}.signature-logo{max-width:100%}}
+
+/* Canais profissionais: contato e rodapé */
+.contact-link{display:flex;align-items:center;gap:12px}
+.contact-link .contact-icon{display:inline-grid;place-items:center;width:22px;height:22px;flex:0 0 22px;border:1px solid rgba(201,170,117,.65);border-radius:50%;font-size:10px;font-weight:700;color:#c9aa75}
+.contact-link span:last-child{margin-left:auto}
+.footer-social{display:flex;align-items:center;gap:13px}
+.footer-social a{width:27px;height:27px;border:1px solid rgba(201,170,117,.55);border-radius:50%;display:grid;place-items:center;color:#c9aa75;font-size:11px;font-weight:700;transition:background .2s,color .2s}
+.footer-social a:hover{background:#c9aa75;color:#101b2b}
+@media(max-width:800px){.footer-social{order:2}.footer .oab{order:1}.footer p{order:3}}
