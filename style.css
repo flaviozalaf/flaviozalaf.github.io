@@ -65,3 +65,45 @@ h1,h2,h3,.brand-name,.hero-caption,.review-score{font-family:"Cormorant Garamond
 @media(max-width:800px){
   .brand-logo-full{width:min(74vw,360px);max-height:62px}
 }
+
+/* Identidade visual monocromática: preto, branco e tons neutros */
+:root{color-scheme:light}
+body{background:#fff;color:#111}
+.site-header,.hero,.practice,.contact{background:#000!important;color:#fff}
+.intro,.content-section,.reviews{background:#fff!important;color:#111}
+.hero h1 em,.intro h2 em,.practice h2 em,.content-section h2 em,.contact h2 em,
+.eyebrow,.section-label span,.card-number,.text-link span,.outline-link span,
+.contact-link span,.contact-icon,.footer-social a,.review-stars,.review-summary .outline-link{
+ color:#fff!important
+}
+.eyebrow.dark,.section-label span,.intro h2 em,.content-section h2 em,
+.content-feature .eyebrow,.outline-link span{color:#333!important}
+.hero h1 em,.practice h2 em,.contact h2 em{color:#cfcfcf!important}
+.button-light{background:#fff!important;color:#000!important}
+.nav-cta{border-color:#fff!important}
+.nav a:hover,.text-link:hover{color:#ccc!important}
+.portrait-placeholder{border-color:#fff}
+.portrait-placeholder:before{border-color:rgba(255,255,255,.25)}
+.practice-card{border-color:rgba(255,255,255,.28)}
+.card-line{background:#fff}
+.practice-card p,.practice-disclaimer,.hero-lead,.hero-caption span,
+.contact-details>p,.contact-details .contact-small{color:#ccc!important}
+.credential{border-color:#ccc}
+.credential strong{color:#111!important}
+.credential span,.body-copy,.content-copy p,.reviews-intro,.reviews-note{color:#444!important}
+.signature-logo{background:#fff;border:1px solid #ddd;padding:12px}
+.signature-logo img{width:100%;height:auto;display:block}
+.content-feature{background:#f2f2f2}
+.feature-number,.content-feature>a{color:#111!important}
+.contact-link{border-color:rgba(255,255,255,.35)}
+.contact-link .contact-icon{border-color:#fff;color:#fff!important}
+.footer{background:#000!important;color:#ddd}
+.footer .brand-logo{filter:grayscale(1)}
+.footer-social a{border-color:#fff;color:#fff!important}
+.review-summary{background:#000!important;border-color:#777}
+.review-summary .review-stars{color:#fff!important}
+.review-score{color:#fff}
+.review-summary p,.review-summary p span{color:#ddd!important}
+.review-summary .outline-link{color:#fff!important;border-color:#fff}
+.brand-logo-full{width:min(440px,42vw);height:auto;max-height:82px;object-fit:contain;background:#000;padding:5px 12px;border:0}
+@media(max-width:800px){.brand-logo-full{width:min(72vw,360px);max-height:66px}}
