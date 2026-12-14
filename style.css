@@ -272,3 +272,35 @@ body{background:#fff;color:#111}
 .form-privacy{font-size:10px;line-height:1.65;color:#aaa;margin:3px 0 0}
 @media(min-width:1100px){.contact-details{max-width:540px}.contact-form{margin-top:42px;padding-top:34px}.contact-form h3{font-size:30px}.contact-form input,.contact-form select,.contact-form textarea{font-size:14px;padding:16px}.contact-form label{font-size:12px}}
 @media(max-width:800px){.contact-form{margin-top:28px}.contact-form h3{font-size:23px}}
+
+
+/* Ajuste adicional: logomarca com escala real no cabeçalho desktop */
+@media (min-width: 1100px) {
+  .site-header {
+    height: 148px !important;
+    min-height: 148px !important;
+    padding-left: clamp(42px, 4.5vw, 86px) !important;
+    padding-right: clamp(42px, 4.5vw, 86px) !important;
+  }
+  .site-header .brand {
+    flex: 0 0 auto !important;
+    width: min(760px, 47vw) !important;
+    min-width: 560px !important;
+  }
+  .site-header .brand-logo-full {
+    display: block !important;
+    width: 100% !important;
+    max-width: 760px !important;
+    height: auto !important;
+    max-height: 128px !important;
+    object-fit: contain !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: #000 !important;
+  }
+  .site-header .nav {
+    flex: 0 0 auto !important;
+    gap: clamp(22px, 2vw, 36px) !important;
+    white-space: nowrap;
+  }
+}
