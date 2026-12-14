@@ -34,3 +34,20 @@
 .review-summary .outline-link{color:#fff;border-color:#c9aa75}
 .reviews-note{font-size:10px;color:#7b8490;line-height:1.7;margin-top:24px}
 @media(max-width:800px){.reviews-layout{grid-template-columns:1fr;gap:30px}.review-summary{padding:28px}}
+
+/* Identidade tipográfica alinhada à marca enviada */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+body{font-family:"Cormorant Garamond",Georgia,serif}
+body p,body nav,body .eyebrow,body .section-label,body .button,body .text-link,
+body .contact-link,body .footer,body .credential,body .practice-disclaimer,
+body .reviews-note,body .review-summary p{font-family:"Cormorant Garamond",Georgia,serif}
+h1,h2,h3,.brand-name,.hero-caption,.review-score{font-family:"Cormorant Garamond",Georgia,serif}
+.site-header{height:112px}
+.brand-logo-full{width:min(440px,42vw);height:auto;max-height:82px;object-fit:contain;background:#fff;border:1px solid #e6e2d9;padding:5px 12px}
+.brand{gap:0}
+.brand-name{display:none}
+@media(max-width:800px){
+ .site-header{height:88px}
+ .brand-logo-full{width:min(72vw,360px);max-height:66px}
+ .nav{top:88px}
+}
