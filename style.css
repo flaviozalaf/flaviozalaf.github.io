@@ -116,3 +116,16 @@ body{background:#fff;color:#111}
 .map-link{display:inline-block;margin-top:14px;color:#fff;font-size:13px;text-decoration:underline;text-underline-offset:4px}
 .map-link:hover{color:#ccc}
 @media(max-width:700px){.map-section{margin-top:40px}.map-frame{height:290px}}
+
+/* Cabeçalho: logomarca com maior presença visual */
+.brand-logo-full{
+  width:min(560px, 48vw);
+  max-height:104px;
+  padding:4px 10px;
+}
+@media(max-width:800px){
+  .brand-logo-full{
+    width:min(82vw, 420px);
+    max-height:78px;
+  }
+}
