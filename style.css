@@ -51,3 +51,17 @@ h1,h2,h3,.brand-name,.hero-caption,.review-score{font-family:"Cormorant Garamond
  .brand-logo-full{width:min(72vw,360px);max-height:66px}
  .nav{top:88px}
 }
+
+/* Logo sem fundo branco: versão transparente para o cabeçalho escuro */
+.brand-logo-full{
+  background:transparent!important;
+  border:0!important;
+  padding:0!important;
+  box-shadow:none!important;
+  width:min(460px,42vw);
+  max-height:78px;
+  object-fit:contain;
+}
+@media(max-width:800px){
+  .brand-logo-full{width:min(74vw,360px);max-height:62px}
+}
