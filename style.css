@@ -311,3 +311,31 @@ body{background:#fff;color:#111}
 .professional-profile>.intro,
 .professional-profile>.practice,
 .professional-profile>.content-section{width:100%}
+
+
+/* Fotografia do escritório posicionada abaixo do título da seção de contato. */
+.office-photo {
+  width: 100%;
+  max-width: 560px;
+  margin: 34px 0 0;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.22);
+  background: #111;
+}
+.office-photo img {
+  display: block;
+  width: 100%;
+  height: clamp(300px, 34vw, 500px);
+  object-fit: cover;
+  object-position: center 55%;
+}
+@media (max-width: 800px) {
+  .office-photo {
+    max-width: 100%;
+    margin-top: 26px;
+  }
+  .office-photo img {
+    height: min(112vw, 520px);
+    object-position: center 55%;
+  }
+}
