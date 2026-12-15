@@ -304,3 +304,10 @@ body{background:#fff;color:#111}
     white-space: nowrap;
   }
 }
+
+/* Perfil profissional consolidado: Sobre, Áreas de Atuação e Conteúdo Jurídico
+   permanecem visualmente organizados, mas pertencem a uma única seção e âncora. */
+.professional-profile{display:block;width:100%}
+.professional-profile>.intro,
+.professional-profile>.practice,
+.professional-profile>.content-section{width:100%}
